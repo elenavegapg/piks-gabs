@@ -268,11 +268,13 @@
   <!-- Modal de vista rápida / personalización -->
   <div id="product-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden border border-slate-200">
-      <div class="relative bg-slate-100">
-        <img id="modal-img" src="" alt="" class="w-full h-64 object-cover">
-        <button id="close-modal" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-700 shadow flex items-center justify-center">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
+      <div class="p-4 pb-0">
+        <div class="relative bg-slate-100 rounded-2xl overflow-hidden border border-slate-200/70">
+          <img id="modal-img" src="" alt="" class="w-full h-72 sm:h-96 object-cover scale-110 origin-top">
+          <button id="close-modal" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-700 shadow flex items-center justify-center">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
       </div>
       <div class="p-6 space-y-4">
         <div>
@@ -621,7 +623,7 @@
               src="${getProductImg(p)}"
               onerror="this.onerror=null;this.src='${getFallbackImg(p)}';"
               alt="${p.title}"
-              class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500"
+              class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-500"
             >
             <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-xs text-slate-800 text-[11px] font-bold px-2.5 py-1 rounded-full shadow-sm">
               #${p.id}
